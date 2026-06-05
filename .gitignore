@@ -1,0 +1,27 @@
+# --- Артефакты компиляции (GCC / C++) ---
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.xpl
+
+# --- Папки сборки (Code::Blocks / Make) ---
+bin/
+obj/
+build/
+
+# --- Временные файлы Code::Blocks ---
+*.depend
+*.layout
+*.swp
+
+# --- Специфичные файлы Windows/macOS ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Логи и отчеты ---
+*.log
